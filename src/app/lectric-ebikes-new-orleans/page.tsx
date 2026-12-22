@@ -1,4 +1,9 @@
 import type { Metadata } from 'next';
+import BrandBikes from '@/components/BrandBikes';
+
+// Same caching as /api/catalog: static page, refreshed from the Google Sheet feed at most every 5 minutes.
+export const dynamic = 'force-static';
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   alternates: { canonical: '/lectric-ebikes-new-orleans' },
@@ -52,10 +57,6 @@ export default function LectricPage() {
         .bikes-section { max-width: 1100px; margin: 0 auto; padding: 3rem 1.5rem; }
         .bikes-section h2 { font-family: 'Bebas Neue', sans-serif; font-size: 2rem; letter-spacing: 2px; color: #0a0a0a; margin-bottom: 0.5rem; }
         .bikes-section-sub { font-size: 0.85rem; color: #6b7280; margin-bottom: 2rem; }
-        .coming-soon { background: #f0fdf4; border: 2px solid #2d6a4f; border-radius: 14px; padding: 3rem 2rem; text-align: center; }
-        .coming-soon h3 { font-family: 'Bebas Neue', sans-serif; font-size: 1.8rem; letter-spacing: 2px; color: #2d6a4f; margin-bottom: 0.5rem; }
-        .coming-soon p { font-size: 0.95rem; color: #374151; margin-bottom: 1.5rem; line-height: 1.7; }
-        .btn-contact { display: inline-block; background: #2d6a4f; color: white; padding: 0.8rem 2rem; border-radius: 8px; font-weight: 700; font-size: 0.85rem; letter-spacing: 1px; text-transform: uppercase; text-decoration: none; }
         .brand-cta { background: #2d6a4f; color: white; text-align: center; padding: 3rem 2rem; }
         .brand-cta h2 { font-family: 'Bebas Neue', sans-serif; font-size: 2rem; letter-spacing: 2px; margin-bottom: 0.5rem; }
         .brand-cta p { color: #d8f3dc; font-size: 0.95rem; margin-bottom: 1.5rem; }
@@ -100,11 +101,7 @@ export default function LectricPage() {
       <div className="bikes-section">
         <h2>Our Lectric eBikes</h2>
         <p className="bikes-section-sub">All models fully assembled with the JBird Special.</p>
-        <div className="coming-soon">
-          <h3>Please Excuse Our Progress</h3>
-          <p>We Are Updating our Inventory.<br/>If You Need an eBike Now, Contact Us — We're Here to Help.</p>
-          <a className="btn-contact" href="https://docs.google.com/forms/d/e/1FAIpQLSf3jjkIX_bqHy_3Vnk3t-UKb5kh8UWBOM6wAUOYzu3hFzME4w/viewform" target="_blank">Contact Us</a>
-        </div>
+        <BrandBikes brand="Lectric" />
       </div>
       <div className="brand-cta">
         <h2>Ready to Test Ride?</h2>

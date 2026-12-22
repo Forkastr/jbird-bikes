@@ -1,5 +1,9 @@
 import type { Metadata } from 'next';
-import GotraxBikes from './GotraxBikes';
+import BrandBikes from '@/components/BrandBikes';
+
+// Same caching as /api/catalog: static page, refreshed from the Google Sheet feed at most every 5 minutes.
+export const dynamic = 'force-static';
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   alternates: { canonical: '/gotrax-ebikes-new-orleans' },
@@ -134,7 +138,7 @@ export default function GotraxPage() {
       <div className="bikes-section">
         <h2>Our Gotrax eBikes</h2>
         <p className="bikes-section-sub">All models fully assembled with the JBird Special. Stop by and test ride one today.</p>
-        <GotraxBikes />
+        <BrandBikes brand="Gotrax" />
       </div>
 
       <div className="brand-cta">
