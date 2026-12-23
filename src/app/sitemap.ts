@@ -47,6 +47,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/gyroor-ebikes-new-orleans`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/lectric-ebikes-new-orleans`,
       lastModified: new Date(),
       changeFrequency: 'weekly',
