@@ -17,12 +17,9 @@ export const metadata: Metadata = {
   description:
     'Flexible lease-to-own options on eBikes. Check your eligibility and terms in minutes. Local shop on the Lafitte Greenway.',
   keywords: [
-    'Aventon eBikes New Orleans',
+    'Narrak eBikes New Orleans',
     'Lectric eBike dealer NOLA',
     'Gotrax eBike shop',
-    'Mockwheel eBike New Orleans',
-    'Retrospec eBike dealer',
-    'Vanpowers eBike NOLA',
     'buy eBike fully assembled New Orleans',
     'local eBike repair Lafitte Greenway',
     'eBikes under 1000 New Orleans',

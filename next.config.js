@@ -13,6 +13,8 @@ const nextConfig = {
     return [
       { source: '/nolaincentive', destination: '/sales.html', permanent: true },
       { source: '/nolaincentive/:path*', destination: '/sales.html', permanent: true },
+      // Brands JBird no longer sells (Dec 2026).
+      { source: '/:brand(aventon|retrospec|mockwheel|vanpowers)-ebikes-new-orleans', destination: '/sales.html', permanent: true },
     ];
   },
 }

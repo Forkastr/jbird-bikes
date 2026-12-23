@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     'eBike assembly cost New Orleans',
     'eBike repair New Orleans',
     'eBike financing New Orleans',
-    'Gotrax Aventon Lectric dealer New Orleans',
+    'Gotrax Lectric Narrak dealer New Orleans',
   ],
   openGraph: {
     title: 'FAQ | JBird Bikes New Orleans',
@@ -29,8 +29,8 @@ const faqs = [
     category: 'Buying an eBike',
     items: [
       {
-        q: 'Where can I buy a Gotrax, Aventon, or Lectric eBike in New Orleans?',
-        a: 'Right here at JBird Bikes, located on the Lafitte Greenway at 2336 St. Louis Street. We are an authorized dealer for Gotrax, Aventon, Lectric, Retrospec, Mockwheel, Vanpowers, and Narrak. Every bike is professionally assembled and ready to ride.',
+        q: 'Where can I buy a Gotrax, Lectric, or Narrak eBike in New Orleans?',
+        a: 'Right here at JBird Bikes, located on the Lafitte Greenway at 2336 St. Louis Street. We are an authorized dealer for Gotrax, Lectric, and Narrak. Every bike is professionally assembled and ready to ride.',
       },
       {
         q: 'What eBikes do you carry under $1,000?',

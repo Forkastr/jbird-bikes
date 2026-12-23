@@ -73,7 +73,7 @@ export default function LectricPage() {
             <div className="brand-badge">Authorized Dealer</div>
             <div className="brand-badge">Test Rides Available</div>
             <div className="brand-badge">Professional Assembly</div>
-            <div className="brand-badge">Lifetime Warranty Support</div>
+            <div className="brand-badge">1-Year Warranty</div>
           </div>
         </div>
       </div>
@@ -86,7 +86,7 @@ export default function LectricPage() {
         <div className="brand-stat-box">
           <div className="brand-stat"><div className="brand-stat-num">300K+</div><div className="brand-stat-label">Bikes Sold</div></div>
           <div className="brand-stat"><div className="brand-stat-num">#1</div><div className="brand-stat-label">Folding eBike</div></div>
-          <div className="brand-stat"><div className="brand-stat-num">5yr</div><div className="brand-stat-label">Warranty</div></div>
+          <div className="brand-stat"><div className="brand-stat-num">1yr</div><div className="brand-stat-label">Warranty</div></div>
           <div className="brand-stat"><div className="brand-stat-num">2019</div><div className="brand-stat-label">Founded</div></div>
         </div>
       </div>
