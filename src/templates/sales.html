@@ -264,10 +264,10 @@
 <script src="/catalog.js"></script>
 <script>
   // Category rows in display order; any other category in the sheet shows before Accessories.
-  const CATEGORY_ORDER = ['City & Cargo', 'Folding', 'Fat Tire', 'Mini', 'Electric Mountain Bike', 'Moto', 'EScooters', 'ETrikes', 'Hoverboard'];
+  const CATEGORY_ORDER = ['City & Cargo', 'Folding', 'Fat Tire', 'Mini', 'Electric Mountain Bike', 'Moto', 'EScooters', 'ETrikes', 'Hoverboard', 'Kids Ride-Ons'];
   const LAST_CATEGORY = 'Accessories';
   const CATEGORY_LABELS = { EScooters: 'eScooters', ETrikes: 'eTrikes', Hoverboard: 'Hoverboards', Preowned: 'Pre-Owned' };
-  const TYPE_ORDER = ['eBikes', 'eScooters', 'eTrikes', 'Hoverboards', 'Accessories'];
+  const TYPE_ORDER = ['eBikes', 'eScooters', 'eTrikes', 'Hoverboards', 'Kids Ride-Ons', 'Accessories'];
 
   let ALL_BIKES = [];
   const state = { q: '', type: 'All', category: 'All', brand: 'All' };
@@ -285,6 +285,7 @@
     if (c === 'escooters') return 'eScooters';
     if (c === 'etrikes') return 'eTrikes';
     if (c === 'hoverboard') return 'Hoverboards';
+    if (c === 'kids ride-ons') return 'Kids Ride-Ons';
     if (c === 'accessories') return 'Accessories';
     return 'eBikes';
   }
