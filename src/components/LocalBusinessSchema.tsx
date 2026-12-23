@@ -12,7 +12,7 @@ export default function LocalBusinessSchema() {
         image: 'https://jbirdbikes.com/hero-bike.jpg',
         logo: 'https://jbirdbikes.com/hero-bike.jpg',
         description:
-          'Authorized dealer for Gotrax, Aventon, Lectric, Retrospec, Mockwheel, and Vanpowers eBikes in New Orleans. Every bike sold fully assembled with a 21-point safety check and a free 30-day shakeout tune-up. Located on the Lafitte Greenway.',
+          'Authorized dealer for Gotrax, Lectric, and Narrak eBikes in New Orleans. Every bike sold fully assembled with a 21-point safety check and a free 30-day shakeout tune-up. Located on the Lafitte Greenway.',
         address: {
           '@type': 'PostalAddress',
           streetAddress: '2336 St. Louis Street',
@@ -76,16 +76,13 @@ export default function LocalBusinessSchema() {
       {
         '@type': 'Product',
         '@id': 'https://jbirdbikes.com/#product-ebikes',
-        name: 'Professional Assembled eBikes — Aventon, Lectric, Retrospec, Gotrax, Mockwheel, Vanpowers',
+        name: 'Professional Assembled eBikes — Gotrax, Lectric, Narrak',
         description:
-          'Authorized dealer stock of Aventon, Lectric, Retrospec, Gotrax, Mockwheel, and Vanpowers eBikes. Every unit sold includes professional 21-point assembly and a free 30-day shakeout tune-up. No-Flat tire sealant is an optional $30 add-on. Available for in-store pickup in New Orleans.',
+          'Authorized dealer stock of Gotrax, Lectric, and Narrak eBikes. Every unit sold includes professional 21-point assembly and a free 30-day shakeout tune-up. No-Flat tire sealant is an optional $30 add-on. Available for in-store pickup in New Orleans.',
         brand: [
-          { '@type': 'Brand', name: 'Aventon' },
+          { '@type': 'Brand', name: 'Narrak' },
           { '@type': 'Brand', name: 'Lectric' },
           { '@type': 'Brand', name: 'Gotrax' },
-          { '@type': 'Brand', name: 'Retrospec' },
-          { '@type': 'Brand', name: 'Mockwheel' },
-          { '@type': 'Brand', name: 'Vanpowers' },
         ],
         offers: {
           '@type': 'AggregateOffer',
