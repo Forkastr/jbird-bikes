@@ -20,7 +20,7 @@ export type Bike = Record<string, unknown>;
 // The sheet tabs don't spell categories the same way (e.g. ETrikes uses "ETrike");
 // the website expects the plural forms.
 const CATEGORY_ALIASES: Record<string, string> = {
-  etrike: 'ETrikes', escooter: 'EScooters', accessory: 'Accessories',
+  etrike: 'ETrikes', escooter: 'EScooters', accessory: 'Accessories', hoverboards: 'Hoverboard',
   // Pre-owned bikes are marked in the Category column; any common spelling becomes "Preowned".
   preowned: 'Preowned', 'pre-owned': 'Preowned', 'pre owned': 'Preowned', used: 'Preowned',
 };

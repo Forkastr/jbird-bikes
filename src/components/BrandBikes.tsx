@@ -2,7 +2,7 @@ import { fetchCatalog, type Bike } from '@/lib/catalog';
 
 // Server component: the bikes are in the HTML that search engines and AI assistants receive.
 // Pages that use it set `revalidate = 300`, so Google Sheet edits show within about 5 minutes.
-const NON_EBIKE_CATEGORIES = ['escooters', 'etrikes', 'accessories'];
+const NON_EBIKE_CATEGORIES = ['escooters', 'etrikes', 'hoverboard', 'accessories'];
 
 const text = (v: unknown) => String(v ?? '').trim();
 
