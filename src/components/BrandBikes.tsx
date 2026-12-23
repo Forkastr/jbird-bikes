@@ -15,6 +15,8 @@ const CSS = `
   .b-bike-card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(45,106,79,0.13); }
   .b-bike-img { width: 100%; height: 180px; background: #f0f4f0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
   .b-bike-img img { width: 100%; height: 100%; object-fit: cover; }
+  .b-bike-grid-full .b-bike-img { background: white; }
+  .b-bike-grid-full .b-bike-img img { object-fit: contain; }
   .b-bike-body { padding: 1rem; flex: 1; display: flex; flex-direction: column; }
   .b-bike-status { font-size: 0.65rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #2d6a4f; margin-bottom: 0.4rem; }
   .b-bike-title { font-family: 'Bebas Neue', sans-serif; font-size: 1.2rem; font-weight: 400; letter-spacing: 1px; color: #0a0a0a; margin-bottom: 0.4rem; flex: 1; }
@@ -58,7 +60,7 @@ export default async function BrandBikes({
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: CSS }} />
-      <div className="b-bike-grid">
+      <div className={only ? 'b-bike-grid b-bike-grid-full' : 'b-bike-grid'}>
         {bikes.map((b) => (
           <div className="b-bike-card" key={text(b['Slug'])}>
             <div className="b-bike-img">
