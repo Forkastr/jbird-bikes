@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   keywords: [
     'Narrak eBike New Orleans',
     'Narrak dealer New Orleans',
-    'Narrak enarrak trike New Orleans',
+    'Narrak electric trike New Orleans',
     'Narrak authorized dealer Louisiana',
   ],
   openGraph: {
@@ -78,7 +78,7 @@ export default function NarrakPage() {
       <div className="brand-about">
         <div className="brand-about-text">
           <h2>About Our Narrak Rides</h2>
-          <p>Narrak covers a lot of ground: folding fat-tire eBikes, full-size eBikes, and a wide choice of enarrak trikes, including folding and semi-recumbent models.</p>
+          <p>Narrak covers a lot of ground: folding fat-tire eBikes, full-size eBikes, and a wide choice of electric trikes, including folding and semi-recumbent models.</p>
           <p>Want three wheels for extra stability, or a fat-tire bike that folds? Come in and try both. We build every Narrak in our shop, so it is ready to ride when you pick it up.</p>
         </div>
         <div className="brand-stat-box">
@@ -91,7 +91,7 @@ export default function NarrakPage() {
       <div className="jbird-special">
         <div className="jbird-special-title">The JBird Special</div>
         <div className="jbird-special-inner">
-          <div className="special-card"><div className="special-num">21</div><div className="special-title">Point Safety Check</div><div className="special-desc">Every bike is professionally assembled and inspected before you ride. Brakes, gears, enarrakals — all verified.</div></div>
+          <div className="special-card"><div className="special-num">21</div><div className="special-title">Point Safety Check</div><div className="special-desc">Every bike is professionally assembled and inspected before you ride. Brakes, gears, electricals — all verified.</div></div>
           <div className="special-card"><div className="special-num">No</div><div className="special-title">Flat Tire Sealant</div><div className="special-desc">$30 add-on. We seal both tires so NOLA potholes and glass don't end your ride.</div></div>
           <div className="special-card"><div className="special-num">30</div><div className="special-title">Day Shakeout Tune-Up</div><div className="special-desc">Cables stretch. Spokes settle. Come back within 30 days and we'll re-tune everything for free.</div></div>
         </div>
