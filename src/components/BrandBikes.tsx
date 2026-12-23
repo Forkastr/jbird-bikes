@@ -24,19 +24,33 @@ const CSS = `
 `;
 
 // includeTrikes is for brands whose eTrikes belong on the page (Narrak).
-export default async function BrandBikes({ brand, includeTrikes = false }: { brand: string; includeTrikes?: boolean }) {
+// categories shows only those categories, for pages split into sections (Gyroor); label names them when none are in stock.
+export default async function BrandBikes({
+  brand,
+  includeTrikes = false,
+  categories,
+  label = 'eBikes',
+}: {
+  brand: string;
+  includeTrikes?: boolean;
+  categories?: string[];
+  label?: string;
+}) {
+  const only = categories?.map((c) => c.toLowerCase());
   const hidden = includeTrikes ? HIDDEN_CATEGORIES : [...HIDDEN_CATEGORIES, 'etrikes'];
   const bikes = (await fetchCatalog()).filter(
     (b) =>
       brandOf(b) === brand.toLowerCase() &&
-      !hidden.includes(text(b['Category']).toLowerCase()) &&
+      (only
+        ? only.includes(text(b['Category']).toLowerCase())
+        : !hidden.includes(text(b['Category']).toLowerCase())) &&
       text(b['JBird Status']).toLowerCase() === 'available',
   );
 
   if (bikes.length === 0) {
     return (
       <p style={{ color: '#6b7280', textAlign: 'center', padding: '3rem' }}>
-        No {brand} eBikes in stock right now. <a href="/sales.html">See all our bikes</a> or call (504) 521-6997.
+        No {brand} {label} in stock right now. <a href="/sales.html">See all our bikes</a> or call (504) 521-6997.
       </p>
     );
   }
