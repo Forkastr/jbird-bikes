@@ -2,7 +2,7 @@ import { fetchCatalog, type Bike } from '@/lib/catalog';
 
 // Server component: the bikes are in the HTML that search engines and AI assistants receive.
 // Pages that use it set `revalidate = 300`, so Google Sheet edits show within about 5 minutes.
-const NON_EBIKE_CATEGORIES = ['escooters', 'etrikes', 'accessories'];
+const HIDDEN_CATEGORIES = ['escooters', 'accessories'];
 
 const text = (v: unknown) => String(v ?? '').trim();
 
@@ -23,11 +23,13 @@ const CSS = `
   .b-btn-findout:hover { background: #40916c; }
 `;
 
-export default async function BrandBikes({ brand }: { brand: string }) {
+// includeTrikes is for brands whose eTrikes belong on the page (Narrak).
+export default async function BrandBikes({ brand, includeTrikes = false }: { brand: string; includeTrikes?: boolean }) {
+  const hidden = includeTrikes ? HIDDEN_CATEGORIES : [...HIDDEN_CATEGORIES, 'etrikes'];
   const bikes = (await fetchCatalog()).filter(
     (b) =>
       brandOf(b) === brand.toLowerCase() &&
-      !NON_EBIKE_CATEGORIES.includes(text(b['Category']).toLowerCase()) &&
+      !hidden.includes(text(b['Category']).toLowerCase()) &&
       text(b['JBird Status']).toLowerCase() === 'available',
   );
 
