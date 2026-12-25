@@ -186,6 +186,9 @@
     .apply-big:hover { background: var(--blue); color: #fff; }
     .text-big { flex: 1 1 200px; background: var(--blue); color: #fff; border: 2px solid var(--ink); padding: 18px 24px; font-size: clamp(22px, 6.4vw, 32px); min-height: 64px; }
     .text-big:hover { background: var(--ink); color: var(--yellow); }
+    .reserve-big { flex: 1 1 200px; background: var(--blue); color: #fff; border: 2px solid var(--ink); padding: 18px 24px; font-size: clamp(22px, 6.4vw, 32px); min-height: 64px; }
+    .reserve-big { background: var(--yellow); color: var(--ink); border-color: var(--ink); }
+    .reserve-big:hover { background: #fff; color: var(--ink); }
     .after-apply { display: flex; flex-direction: column; gap: 6px; font-size: 16px; line-height: 1.5; }
     .after-apply a { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 
@@ -377,6 +380,9 @@
           <a href="https://forms.gle/zWrq6nnSNzs2j9Z69" target="_blank" rel="noopener noreferrer" class="btn apply-big">
             APPLY FOR THE PROMO
           </a>
+        </div>
+        <div class="apply-row no-print" id="reserve-row" hidden>
+          <a href="/checkout.html" class="btn reserve-big" id="reserve-link">Reserve &amp; pay at the shop</a>
         </div>
         <div class="apply-row no-print">
           <a href="sms:+15045216997" class="btn text-big">TEXT: (504) 521-6997</a>
@@ -655,6 +661,10 @@
         </div>
       </a>`;
     }).join('');
+
+    // Rides in stock can be reserved online with no payment (see /checkout.html).
+    $('reserve-row').hidden = isAccessory || str(bike['JBird Status']).toLowerCase() !== 'available';
+    $('reserve-link').href = '/checkout.html?slug=' + encodeURIComponent(str(bike['Slug']));
 
     $('print-link').href = '/print.html?slug=' + encodeURIComponent(str(bike['Slug']));
 
