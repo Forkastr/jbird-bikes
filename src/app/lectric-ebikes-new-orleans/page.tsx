@@ -8,7 +8,7 @@ export const revalidate = 300;
 export const metadata: Metadata = {
   alternates: { canonical: '/lectric-ebikes-new-orleans' },
   title: { absolute: 'Lectric eBikes New Orleans | JBird Bikes' },
-  description: 'Lectric eBikes in New Orleans, assembled and safety-checked in our shop on the Lafitte Greenway. Test rides Mon–Sat. Lease-to-own from $29.99/week.',
+  description: 'Lectric eBikes in New Orleans, assembled and safety-checked in our shop on the Lafitte Greenway. Open Mon–Sat. Lease-to-own from $29.99/week.',
   keywords: [
     'Lectric eBike New Orleans',
     'Lectric dealer New Orleans',
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'Lectric eBikes New Orleans | JBird Bikes — Authorized Dealer',
-    description: 'Come test-ride a Lectric eBike on the Lafitte Greenway. Every bike comes with our JBird Special Assembly — 21-point safety check and a free 30-day tune-up.',
+    description: 'Find your Lectric eBike at our shop on the Lafitte Greenway. Every bike comes with our JBird Special Assembly — 21-point safety check and a free 30-day tune-up.',
     url: 'https://jbirdbikes.com/lectric-ebikes-new-orleans',
     images: [{ url: '/hero-bike.jpg', width: 1200, height: 630 }],
   },
@@ -68,10 +68,9 @@ export default function LectricPage() {
         <div className="brand-hero-inner">
           <div className="brand-eyebrow">Authorized Dealer · New Orleans</div>
           <h1>Lectric eBikes <span>In New Orleans</span></h1>
-          <p>Come test-ride a Lectric eBike on the Lafitte Greenway. Every bike comes fully assembled with our JBird Special — a professional 21-point safety inspection and a free 30-day shakeout tune-up. Add No-Flat tire sealant for $30. Built for NOLA streets. Built to last.</p>
+          <p>Find your Lectric eBike at our shop on the Lafitte Greenway. Every bike comes fully assembled with our JBird Special — a professional 21-point safety inspection and a free 30-day shakeout tune-up. Add No-Flat tire sealant for $30. Built for NOLA streets. Built to last.</p>
           <div className="brand-badges">
             <div className="brand-badge">Authorized Dealer</div>
-            <div className="brand-badge">Test Rides Available</div>
             <div className="brand-badge">Professional Assembly</div>
             <div className="brand-badge">1-Year Warranty</div>
           </div>
@@ -104,7 +103,7 @@ export default function LectricPage() {
         <BrandBikes brand="Lectric" />
       </div>
       <div className="brand-cta">
-        <h2>Ready to Test Ride?</h2>
+        <h2>Ready to Find Your Lectric?</h2>
         <p>Visit us on the Lafitte Greenway. We're here to help you find the right Lectric eBike for NOLA.</p>
         <a className="btn-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSf3jjkIX_bqHy_3Vnk3t-UKb5kh8UWBOM6wAUOYzu3hFzME4w/viewform" target="_blank">Contact Us</a>
         <a className="btn-cta-outline" href="/sales.html">Browse All Bikes</a>

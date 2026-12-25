@@ -8,7 +8,7 @@ export const revalidate = 300;
 export const metadata: Metadata = {
   alternates: { canonical: '/narrak-ebikes-new-orleans' },
   title: { absolute: 'Narrak eBikes & eTrikes New Orleans | JBird Bikes' },
-  description: 'Narrak eBikes and eTrikes in New Orleans, assembled and safety-checked in our shop on the Lafitte Greenway. Test rides Mon–Sat. Lease-to-own available.',
+  description: 'Narrak eBikes and eTrikes in New Orleans, assembled and safety-checked in our shop on the Lafitte Greenway. Open Mon–Sat. Lease-to-own available.',
   keywords: [
     'Narrak eBike New Orleans',
     'Narrak dealer New Orleans',
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'Narrak eBikes & eTrikes New Orleans | JBird Bikes — Authorized Dealer',
-    description: 'Come test-ride a Narrak eBike or eTrike on the Lafitte Greenway. Every one comes with our 21-point safety check and a free 30-day tune-up.',
+    description: 'Find your Narrak eBike or eTrike at our shop on the Lafitte Greenway. Every one comes with our 21-point safety check and a free 30-day tune-up.',
     url: 'https://jbirdbikes.com/narrak-ebikes-new-orleans',
     images: [{ url: '/hero-bike.jpg', width: 1200, height: 630 }],
   },
@@ -66,10 +66,9 @@ export default function NarrakPage() {
         <div className="brand-hero-inner">
           <div className="brand-eyebrow">Authorized Dealer · New Orleans</div>
           <h1>Narrak eBikes &amp; eTrikes <span>In New Orleans</span></h1>
-          <p>Come test-ride a Narrak eBike or eTrike on the Lafitte Greenway. Every ride comes fully assembled with our JBird Special — a professional 21-point safety inspection and a free 30-day shakeout tune-up. Add No-Flat tire sealant for $30. Built for NOLA streets. Built to last.</p>
+          <p>Find your Narrak eBike or eTrike at our shop on the Lafitte Greenway. Every ride comes fully assembled with our JBird Special — a professional 21-point safety inspection and a free 30-day shakeout tune-up. Add No-Flat tire sealant for $30. Built for NOLA streets. Built to last.</p>
           <div className="brand-badges">
             <div className="brand-badge">Authorized Dealer</div>
-            <div className="brand-badge">Test Rides Available</div>
             <div className="brand-badge">Professional Assembly</div>
             <div className="brand-badge">1-Year Warranty</div>
           </div>
@@ -102,7 +101,7 @@ export default function NarrakPage() {
         <BrandBikes brand="Narrak" includeTrikes />
       </div>
       <div className="brand-cta">
-        <h2>Ready to Test Ride?</h2>
+        <h2>Ready to Find Your Narrak?</h2>
         <p>Visit us on the Lafitte Greenway. We're here to help you find the right Narrak eBike for NOLA.</p>
         <a className="btn-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSf3jjkIX_bqHy_3Vnk3t-UKb5kh8UWBOM6wAUOYzu3hFzME4w/viewform" target="_blank">Contact Us</a>
         <a className="btn-cta-outline" href="/sales.html">Browse All Bikes</a>
