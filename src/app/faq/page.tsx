@@ -30,7 +30,7 @@ const faqs = [
     items: [
       {
         q: 'Where can I buy a Gotrax, Lectric, or Narrak eBike in New Orleans?',
-        a: 'Right here at JBird Bikes, located on the Lafitte Greenway at 2336 St. Louis Street. We are an authorized dealer for Gotrax, Lectric, and Narrak. Every bike is professionally assembled and ready to ride.',
+        a: 'Right here at JBird Bikes, located on the Lafitte Greenway at 2336 St. Louis Street. We are an authorized dealer for Gotrax, Lectric, Narrak, and Gyroor. Every bike is professionally assembled and ready to ride.',
       },
       {
         q: 'What eBikes do you carry under $1,000?',

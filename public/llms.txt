@@ -1,6 +1,6 @@
 # JBird Bikes
 
-> JBird Bikes is a neighborhood eBike shop at 2336 St. Louis Street, New Orleans, LA 70119, on the Lafitte Greenway. We sell new and pre-owned UL-certified eBikes, eScooters, and eTrikes, assemble and repair eBikes, and buy and take trade-ins on used eBikes. Lease-to-own is available through Snap Finance from $29.99 per week.
+> JBird Bikes is a neighborhood eBike shop at 2336 St. Louis Street, New Orleans, LA 70119, on the Lafitte Greenway. We sell new and pre-owned eBikes, eScooters, and eTrikes, assemble and repair eBikes, and buy and take trade-ins on used eBikes. Lease-to-own is available through Snap Finance from $29.99 per week.
 
 We work on electric rides only. We do not sell or repair pedal bikes.
 
@@ -12,7 +12,7 @@ We work on electric rides only. We do not sell or repair pedal bikes.
 
 ## What we offer
 
-- [eBike sales](https://jbirdbikes.com/sales.html): New and pre-owned eBikes, eScooters, and eTrikes. Every bike we sell is UL-certified and assembled in our shop.
+- [eBike sales](https://jbirdbikes.com/sales.html): New and pre-owned eBikes, eScooters, and eTrikes. Every bike we sell is assembled in our shop. The safety standard for each model is on its product page.
 - Brands we carry: Authorized dealer for [Gotrax](https://jbirdbikes.com/gotrax-ebikes-new-orleans), [Lectric](https://jbirdbikes.com/lectric-ebikes-new-orleans), and [Narrak](https://jbirdbikes.com/narrak-ebikes-new-orleans). We are also a [Gyroor](https://jbirdbikes.com/gyroor-ebikes-new-orleans) dealer.
 - [Professional eBike assembly](https://jbirdbikes.com/assembly.html): $135 flat rate, any brand, with a 21-point safety check and a free 30-day shakeout tune-up.
 - No-Flat tire sealant: $30 add-on.
@@ -31,4 +31,4 @@ We work on electric rides only. We do not sell or repair pedal bikes.
 
 - Facebook: https://www.facebook.com/JBirdBikeShop
 - Instagram: https://www.instagram.com/jbirdbikes
-- Yelp: https://www.yelp.com/biz/jbird-bike-shop-new-orleans
+- Yelp: https://www.yelp.com/biz/jbird-bikes-new-orleans-2
