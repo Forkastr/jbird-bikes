@@ -10,7 +10,7 @@ export const dynamic = 'force-static';
 export const metadata: Metadata = {
   title: { absolute: 'eBike Shop New Orleans | JBird Bikes on the Lafitte Greenway' },
   description:
-    'Neighborhood eBike shop at 2336 St. Louis St. UL-certified eBikes, pro assembly, repair, and lease-to-own from $29.99/week. Mon–Sat 10–5.',
+    'Neighborhood eBike shop at 2336 St. Louis St. eBikes, eScooters and eTrikes, pro assembly, repair, and lease-to-own from $29.99/week. Mon–Sat 10–5.',
   alternates: { canonical: '/' },
 };
 
@@ -83,8 +83,8 @@ export default async function HomePage() {
                 <p><strong>Built by pros, not out of a box.</strong>Every vehicle we sell is JBird Bike certified and guaranteed.</p>
               </li>
               <li className={styles.whyItem}>
-                <span className={styles.whyIcon} style={{ background: '#2e8b3e' }}>UL</span>
-                <p><strong>Safety certified.</strong>We sell UL-certified rides only.</p>
+                <span className={styles.whyIcon} style={{ background: '#2e8b3e' }}>✓</span>
+                <p><strong>Safety first.</strong>Ask us which safety standard a ride meets before you buy it.</p>
               </li>
               <li className={styles.whyItem}>
                 <span className={styles.whyIcon} style={{ background: '#d43a2f' }}>NF</span>

@@ -12,7 +12,7 @@ export default function LocalBusinessSchema() {
         image: 'https://jbirdbikes.com/hero-bike.jpg',
         logo: 'https://jbirdbikes.com/hero-bike.jpg',
         description:
-          'Authorized dealer for Gotrax, Lectric, and Narrak eBikes in New Orleans. Every bike sold fully assembled with a 21-point safety check and a free 30-day shakeout tune-up. Located on the Lafitte Greenway.',
+          'Authorized dealer for Gotrax, Lectric, Narrak, and Gyroor eBikes in New Orleans. Every bike sold fully assembled with a 21-point safety check and a free 30-day shakeout tune-up. Located on the Lafitte Greenway.',
         address: {
           '@type': 'PostalAddress',
           streetAddress: '2336 St. Louis Street',
@@ -23,20 +23,23 @@ export default function LocalBusinessSchema() {
         },
         geo: {
           '@type': 'GeoCoordinates',
-          latitude: 29.9678,
-          longitude: -90.0811,
+          latitude: 29.96628,
+          longitude: -90.08119,
         },
         areaServed: {
           '@type': 'GeoCircle',
           geoMidpoint: {
             '@type': 'GeoCoordinates',
-            latitude: 29.9678,
-            longitude: -90.0811,
+            latitude: 29.96628,
+            longitude: -90.08119,
           },
           geoRadius: '48280',
         },
         sameAs: [
-          'https://jbirdbikes.com',
+          'https://www.google.com/maps?cid=6041630238650775947',
+          'https://www.facebook.com/JBirdBikeShop',
+          'https://www.instagram.com/jbirdbikes/',
+          'https://www.yelp.com/biz/jbird-bikes-new-orleans-2',
         ],
         openingHoursSpecification: [
           {
@@ -76,13 +79,14 @@ export default function LocalBusinessSchema() {
       {
         '@type': 'Product',
         '@id': 'https://jbirdbikes.com/#product-ebikes',
-        name: 'Professional Assembled eBikes — Gotrax, Lectric, Narrak',
+        name: 'Professional Assembled eBikes — Gotrax, Lectric, Narrak, Gyroor',
         description:
-          'Authorized dealer stock of Gotrax, Lectric, and Narrak eBikes. Every unit sold includes professional 21-point assembly and a free 30-day shakeout tune-up. No-Flat tire sealant is an optional $30 add-on. Available for in-store pickup in New Orleans.',
+          'Authorized dealer stock of Gotrax, Lectric, Narrak, and Gyroor eBikes. Every unit sold includes professional 21-point assembly and a free 30-day shakeout tune-up. No-Flat tire sealant is an optional $30 add-on. Available for in-store pickup in New Orleans.',
         brand: [
           { '@type': 'Brand', name: 'Narrak' },
           { '@type': 'Brand', name: 'Lectric' },
           { '@type': 'Brand', name: 'Gotrax' },
+          { '@type': 'Brand', name: 'Gyroor' },
         ],
         offers: {
           '@type': 'AggregateOffer',
